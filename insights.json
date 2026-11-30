@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T03:39:08.588545+00:00",
-  "data_as_of": "2026-11-28",
-  "finnhub_fetched_at": "2026-11-28T03:39:32.723188+00:00",
+  "generated_at": "2026-11-30T21:09:47.826139+00:00",
+  "data_as_of": "2026-11-30",
+  "finnhub_fetched_at": "2026-11-30T21:10:16.542686+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 0.7322,
       "revenue_estimate": 1091205547,
-      "days_until": 87,
+      "days_until": 85,
       "history": [
         {
           "period": "2026-09-30",
@@ -46,7 +46,7 @@
       "time": "after_market",
       "eps_estimate": 1.9859,
       "revenue_estimate": 5992563451,
-      "days_until": 88,
+      "days_until": 86,
       "history": [
         {
           "period": "2026-09-30",
@@ -90,7 +90,7 @@
       "ticker": "META",
       "company_name": "META",
       "buy_count": 0,
-      "sell_count": 169,
+      "sell_count": 163,
       "net_value_usd": 0.0,
       "mspr": -52.51,
       "transactions": [
@@ -1886,72 +1886,6 @@
           "value_usd": 0.0,
           "date": "2026-06-15",
           "filing_date": "2026-06-17"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 83965,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 7310,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 2087,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 7310,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 12986,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
-        },
-        {
-          "ticker": "META",
-          "name": "KIMMITT ROBERT M",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 3943,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-03"
         }
       ]
     },
@@ -1959,7 +1893,7 @@
       "ticker": "VST",
       "company_name": "VST",
       "buy_count": 3,
-      "sell_count": 12,
+      "sell_count": 11,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2116,17 +2050,6 @@
           "value_usd": 0.0,
           "date": "2026-06-12",
           "filing_date": "2026-06-16"
-        },
-        {
-          "ticker": "VST",
-          "name": "Montemayor Margaret",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 9760,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-02",
-          "filing_date": "2026-06-04"
         }
       ]
     },
@@ -2134,7 +2057,7 @@
       "ticker": "NFLX",
       "company_name": "NFLX",
       "buy_count": 0,
-      "sell_count": 21,
+      "sell_count": 19,
       "net_value_usd": 0.0,
       "mspr": -29.78,
       "transactions": [
@@ -2346,28 +2269,6 @@
           "value_usd": 0.0,
           "date": "2026-06-17",
           "filing_date": "2026-06-18"
-        },
-        {
-          "ticker": "NFLX",
-          "name": "HASTINGS REED",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 3940,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-02"
-        },
-        {
-          "ticker": "NFLX",
-          "name": "HASTINGS REED",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 57723,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-02"
         }
       ]
     },
@@ -2384,7 +2285,7 @@
       "ticker": "MSFT",
       "company_name": "MSFT",
       "buy_count": 0,
-      "sell_count": 25,
+      "sell_count": 24,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2651,17 +2552,6 @@
           "value_usd": 0.0,
           "date": "2026-06-08",
           "filing_date": "2026-06-10"
-        },
-        {
-          "ticker": "MSFT",
-          "name": "Althoff Judson",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 110477,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-01",
-          "filing_date": "2026-06-02"
         }
       ]
     }
