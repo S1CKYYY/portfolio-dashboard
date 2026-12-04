@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T17:24:14.923056+00:00",
-  "data_as_of": "2026-12-03",
-  "finnhub_fetched_at": "2026-12-03T17:24:41.655832+00:00",
+  "generated_at": "2026-12-04T10:52:34.011856+00:00",
+  "data_as_of": "2026-12-04",
+  "finnhub_fetched_at": "2026-12-04T10:52:58.402776+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 0.7325,
       "revenue_estimate": 1091292900,
-      "days_until": 82,
+      "days_until": 81,
       "history": [
         {
           "period": "2026-09-30",
@@ -46,7 +46,7 @@
       "time": "after_market",
       "eps_estimate": 1.9859,
       "revenue_estimate": 6047103451,
-      "days_until": 83,
+      "days_until": 82,
       "history": [
         {
           "period": "2026-09-30",
@@ -90,10 +90,65 @@
       "ticker": "META",
       "company_name": "META",
       "buy_count": 0,
-      "sell_count": 168,
+      "sell_count": 173,
       "net_value_usd": 0.0,
       "mspr": -52.709,
       "transactions": [
+        {
+          "ticker": "META",
+          "name": "Olivan Javier",
+          "title": "",
+          "transaction_type": "S",
+          "shares": 73357,
+          "price": 0.0,
+          "value_usd": 0.0,
+          "date": "2026-11-30",
+          "filing_date": "2026-12-02"
+        },
+        {
+          "ticker": "META",
+          "name": "Olivan Javier",
+          "title": "",
+          "transaction_type": "S",
+          "shares": 5178,
+          "price": 0.0,
+          "value_usd": 0.0,
+          "date": "2026-11-30",
+          "filing_date": "2026-12-02"
+        },
+        {
+          "ticker": "META",
+          "name": "Olivan Javier",
+          "title": "",
+          "transaction_type": "S",
+          "shares": 605,
+          "price": 0.0,
+          "value_usd": 0.0,
+          "date": "2026-11-30",
+          "filing_date": "2026-12-02"
+        },
+        {
+          "ticker": "META",
+          "name": "Olivan Javier",
+          "title": "",
+          "transaction_type": "S",
+          "shares": 5178,
+          "price": 0.0,
+          "value_usd": 0.0,
+          "date": "2026-11-30",
+          "filing_date": "2026-12-02"
+        },
+        {
+          "ticker": "META",
+          "name": "Olivan Javier",
+          "title": "",
+          "transaction_type": "S",
+          "shares": 9179,
+          "price": 0.0,
+          "value_usd": 0.0,
+          "date": "2026-11-30",
+          "filing_date": "2026-12-02"
+        },
         {
           "ticker": "META",
           "name": "Olivan Javier",
