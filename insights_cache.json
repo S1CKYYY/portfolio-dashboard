@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T21:41:24.011267+00:00",
-  "data_as_of": "2026-12-07",
-  "finnhub_fetched_at": "2026-12-07T21:41:50.551813+00:00",
+  "generated_at": "2026-12-08T04:32:06.012877+00:00",
+  "data_as_of": "2026-12-08",
+  "finnhub_fetched_at": "2026-12-08T04:32:30.917968+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 0.7325,
       "revenue_estimate": 1091292900,
-      "days_until": 78,
+      "days_until": 77,
       "history": [
         {
           "period": "2026-09-30",
@@ -46,7 +46,7 @@
       "time": "after_market",
       "eps_estimate": 1.9859,
       "revenue_estimate": 6047103451,
-      "days_until": 79,
+      "days_until": 78,
       "history": [
         {
           "period": "2026-09-30",
@@ -2395,7 +2395,7 @@
       "ticker": "MSFT",
       "company_name": "MSFT",
       "buy_count": 0,
-      "sell_count": 23,
+      "sell_count": 22,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2640,17 +2640,6 @@
           "value_usd": 0.0,
           "date": "2026-08-04",
           "filing_date": "2026-08-05"
-        },
-        {
-          "ticker": "MSFT",
-          "name": "Numoto Takeshi",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 47468,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-10",
-          "filing_date": "2026-06-12"
         }
       ]
     }
