@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T23:19:25.281396+00:00",
-  "data_as_of": "2026-12-09",
-  "finnhub_fetched_at": "2026-12-09T23:19:50.174548+00:00",
+  "generated_at": "2026-12-10T05:51:42.364776+00:00",
+  "data_as_of": "2026-12-10",
+  "finnhub_fetched_at": "2026-12-10T05:52:06.444041+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 0.7325,
       "revenue_estimate": 1091292900,
-      "days_until": 76,
+      "days_until": 75,
       "history": [
         {
           "period": "2026-09-30",
@@ -46,7 +46,7 @@
       "time": "after_market",
       "eps_estimate": 1.9859,
       "revenue_estimate": 6047103451,
-      "days_until": 77,
+      "days_until": 76,
       "history": [
         {
           "period": "2026-09-30",
@@ -2003,7 +2003,7 @@
       "ticker": "VST",
       "company_name": "VST",
       "buy_count": 3,
-      "sell_count": 11,
+      "sell_count": 10,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2148,17 +2148,6 @@
           "price": 0.0,
           "value_usd": 0.0,
           "date": "2026-06-15",
-          "filing_date": "2026-06-16"
-        },
-        {
-          "ticker": "VST",
-          "name": "BARBAS PAUL M",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 53250,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-12",
           "filing_date": "2026-06-16"
         }
       ]
