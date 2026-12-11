@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T07:43:49.645266+00:00",
+  "generated_at": "2026-12-11T11:15:35.967072+00:00",
   "data_as_of": "2026-12-11",
-  "finnhub_fetched_at": "2026-12-11T07:44:15.015436+00:00",
+  "finnhub_fetched_at": "2026-12-11T11:16:01.248938+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -92,7 +92,7 @@
       "buy_count": 0,
       "sell_count": 178,
       "net_value_usd": 0.0,
-      "mspr": -52.905,
+      "mspr": -100.0,
       "transactions": [
         {
           "ticker": "META",
@@ -2441,7 +2441,7 @@
       "buy_count": 0,
       "sell_count": 22,
       "net_value_usd": 0.0,
-      "mspr": -100.0,
+      "mspr": 100.0,
       "transactions": [
         {
           "ticker": "MSFT",
