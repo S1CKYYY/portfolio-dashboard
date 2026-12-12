@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:15:35.967072+00:00",
-  "data_as_of": "2026-12-11",
-  "finnhub_fetched_at": "2026-12-11T11:16:01.248938+00:00",
+  "generated_at": "2026-12-12T01:22:37.977817+00:00",
+  "data_as_of": "2026-12-12",
+  "finnhub_fetched_at": "2026-12-12T01:23:03.127778+00:00",
   "earnings": [
     {
       "ticker": "VICI",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 0.7325,
       "revenue_estimate": 1091292900,
-      "days_until": 74,
+      "days_until": 73,
       "history": [
         {
           "period": "2026-09-30",
@@ -46,7 +46,7 @@
       "time": "after_market",
       "eps_estimate": 1.9859,
       "revenue_estimate": 6047103451,
-      "days_until": 75,
+      "days_until": 74,
       "history": [
         {
           "period": "2026-09-30",
