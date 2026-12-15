@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T11:37:52.222714+00:00",
-  "data_as_of": "2026-12-12",
-  "finnhub_fetched_at": "2026-12-12T11:38:16.456624+00:00",
+  "generated_at": "2026-12-15T04:54:24.705056+00:00",
+  "data_as_of": "2026-12-15",
+  "finnhub_fetched_at": "2026-12-15T04:54:50.773560+00:00",
   "earnings": [
     {
       "ticker": "VICI",
       "name": "VICI",
       "date": "2027-02-23",
       "time": "after_market",
-      "eps_estimate": 0.7325,
+      "eps_estimate": 0.7339,
       "revenue_estimate": 1091292900,
-      "days_until": 73,
+      "days_until": 70,
       "history": [
         {
           "period": "2026-09-30",
@@ -44,9 +44,9 @@
       "name": "VST",
       "date": "2027-02-24",
       "time": "after_market",
-      "eps_estimate": 1.9859,
-      "revenue_estimate": 6047103451,
-      "days_until": 74,
+      "eps_estimate": 1.9765,
+      "revenue_estimate": 5938065295,
+      "days_until": 71,
       "history": [
         {
           "period": "2026-09-30",
@@ -90,7 +90,7 @@
       "ticker": "META",
       "company_name": "META",
       "buy_count": 0,
-      "sell_count": 178,
+      "sell_count": 173,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -1996,61 +1996,6 @@
           "value_usd": 0.0,
           "date": "2026-07-01",
           "filing_date": "2026-07-06"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 83149,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-17"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 7146,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-17"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 1973,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-17"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 7146,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-17"
-        },
-        {
-          "ticker": "META",
-          "name": "Olivan Javier",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 12846,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-17"
         }
       ]
     },
@@ -2058,7 +2003,7 @@
       "ticker": "VST",
       "company_name": "VST",
       "buy_count": 3,
-      "sell_count": 10,
+      "sell_count": 9,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2193,17 +2138,6 @@
           "value_usd": 0.0,
           "date": "2026-06-18",
           "filing_date": "2026-06-23"
-        },
-        {
-          "ticker": "VST",
-          "name": "BARBAS PAUL M",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 53006,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-15",
-          "filing_date": "2026-06-16"
         }
       ]
     },
@@ -2211,7 +2145,7 @@
       "ticker": "NFLX",
       "company_name": "NFLX",
       "buy_count": 0,
-      "sell_count": 19,
+      "sell_count": 17,
       "net_value_usd": 0.0,
       "mspr": 100.0,
       "transactions": [
@@ -2401,28 +2335,6 @@
           "value_usd": 0.0,
           "date": "2026-08-03",
           "filing_date": "2026-08-04"
-        },
-        {
-          "ticker": "NFLX",
-          "name": "SMITH BRADFORD L",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 79690,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-17",
-          "filing_date": "2026-06-18"
-        },
-        {
-          "ticker": "NFLX",
-          "name": "SMITH BRADFORD L",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 93490,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-06-17",
-          "filing_date": "2026-06-18"
         }
       ]
     },
@@ -2441,7 +2353,7 @@
       "buy_count": 0,
       "sell_count": 22,
       "net_value_usd": 0.0,
-      "mspr": 100.0,
+      "mspr": -80.731,
       "transactions": [
         {
           "ticker": "MSFT",
