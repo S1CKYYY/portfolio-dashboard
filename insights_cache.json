@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T22:43:11.325835+00:00",
-  "data_as_of": "2026-12-16",
-  "finnhub_fetched_at": "2026-12-16T22:43:37.727232+00:00",
+  "generated_at": "2026-12-17T01:59:25.266485+00:00",
+  "data_as_of": "2026-12-17",
+  "finnhub_fetched_at": "2026-12-17T01:59:50.779901+00:00",
   "earnings": [
     {
       "ticker": "VST",
@@ -10,7 +10,7 @@
       "time": "after_market",
       "eps_estimate": 1.9765,
       "revenue_estimate": 5938065295,
-      "days_until": 70,
+      "days_until": 69,
       "history": [
         {
           "period": "2026-09-30",
