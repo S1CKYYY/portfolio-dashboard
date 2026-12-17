@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T01:59:25.266485+00:00",
+  "generated_at": "2026-12-17T15:00:12.212103+00:00",
   "data_as_of": "2026-12-17",
-  "finnhub_fetched_at": "2026-12-17T01:59:50.779901+00:00",
+  "finnhub_fetched_at": "2026-12-17T15:01:01.230942+00:00",
   "earnings": [
     {
       "ticker": "VST",
@@ -2284,7 +2284,7 @@
       "buy_count": 0,
       "sell_count": 22,
       "net_value_usd": 0.0,
-      "mspr": -80.731,
+      "mspr": -80.856,
       "transactions": [
         {
           "ticker": "MSFT",
