@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T18:52:20.258182+00:00",
-  "data_as_of": "2026-12-28",
-  "finnhub_fetched_at": "2026-12-28T18:52:48.988922+00:00",
+  "generated_at": "2026-12-29T00:15:46.720226+00:00",
+  "data_as_of": "2026-12-29",
+  "finnhub_fetched_at": "2026-12-29T00:16:13.538146+00:00",
   "earnings": [],
   "insider": [
     {
@@ -17,7 +17,7 @@
       "ticker": "META",
       "company_name": "META",
       "buy_count": 0,
-      "sell_count": 183,
+      "sell_count": 182,
       "net_value_usd": 0.0,
       "mspr": -100.0,
       "transactions": [
@@ -2022,17 +2022,6 @@
           "value_usd": 0.0,
           "date": "2026-07-06",
           "filing_date": "2026-07-08"
-        },
-        {
-          "ticker": "META",
-          "name": "KIMMITT ROBERT M",
-          "title": "",
-          "transaction_type": "S",
-          "shares": 3443,
-          "price": 0.0,
-          "value_usd": 0.0,
-          "date": "2026-07-01",
-          "filing_date": "2026-07-06"
         }
       ]
     },
